@@ -1,3 +1,7 @@
+## 🚀 About This Project
+
+This project implements an LSTM-based deep learning model using PyTorch to predict stock prices using real-world financial data and is supported by research analysis.
+
 # 📈 LSTM Stock Price Prediction
 
 Built using PyTorch LSTM to predict stock prices.
@@ -29,3 +33,9 @@ The model compares:
 - Test predictions
 ## 📈 Result
 ![Stock Prediction](result.png)
+## 📄 Research References
+
+- [Abstract](research/abstract.pdf)
+- [LSTM Architecture](research/lstm_architecture.pdf)
+- [Research Paper](research/lstm_research_paper.pdf)
+- [Deep Summary](research/summary.md)
